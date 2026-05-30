@@ -1,0 +1,495 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #101014;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-width: 320px;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Navbar */
+nav {
+  width: 100%;
+  background-color: #1b1b22;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  color: white;
+  letter-spacing: 1px;
+}
+
+nav div {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff4d6d;
+}
+
+/* General page layout */
+.page {
+  width: 100%;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 50px 30px;
+  text-align: center;
+}
+
+.page h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.page p {
+  color: #cfcfcf;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Home hero section */
+.hero {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  min-height: 70vh;
+  text-align: left;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  margin-bottom: 25px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #ff4d6d;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.hero-btn:hover {
+  background-color: #ff2f55;
+}
+
+.hero-image img {
+  width: 420px;
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+/* Songs and Apps cards */
+.section-title {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #ff4d6d;
+  font-size: 28px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 230px);
+  gap: 25px;
+  margin: 30px auto;
+  justify-content: center;
+}
+
+.cards a {
+  text-decoration: none;
+}
+
+.card {
+  background-color: #1b1b22;
+  width: 230px;
+  padding: 15px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  background-color: #242430;
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  color: white;
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+.card p {
+  color: #bbbbbb;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+/* Lyrics page */
+.lyrics-box {
+  background-color: #1b1b22;
+  padding: 22px;
+  border-radius: 14px;
+  margin: 25px auto 0;
+  max-width: 800px;
+  text-align: left;
+}
+
+.lyrics-box h2 {
+  color: #ff4d6d;
+  margin-bottom: 8px;
+}
+
+.song-info {
+  color: #bbbbbb;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+/* About section */
+.about-box {
+  background-color: #1b1b22;
+  padding: 22px;
+  border-radius: 14px;
+  margin: 25px auto 0;
+  max-width: 700px;
+}
+
+.about-box h2 {
+  color: #ff4d6d;
+  margin-bottom: 12px;
+}
+
+.about-box ul {
+  padding-left: 22px;
+  line-height: 1.8;
+  color: #dcdcdc;
+  text-align: left;
+}
+
+/* Contact form */
+.contact-title {
+  margin-top: 45px;
+}
+
+.contact-form {
+  margin: 25px auto 0;
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  background-color: #333;
+  color: white;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #aaaaaa;
+}
+
+.contact-form textarea {
+  height: 130px;
+  resize: none;
+}
+
+.contact-form button {
+  background-color: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #ff2f55;
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+  nav {
+    padding: 18px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .page {
+    max-width: 100%;
+    padding: 35px 18px;
+  }
+
+  .page h1 {
+    font-size: 32px;
+  }
+
+  .page p {
+    font-size: 16px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-image img {
+    width: 100%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .about-box,
+  .lyrics-box,
+  .contact-form {
+    width: 100%;
+  }
+}
+.search-box {
+  width: 100%;
+  max-width: 500px;
+  padding: 13px;
+  margin: 25px auto 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  background-color: #333;
+  color: white;
+}
+
+.search-box::placeholder {
+  color: #aaaaaa;
+}
+
+.card span {
+  display: inline-block;
+  margin-top: 10px;
+  color: #ff4d6d;
+  font-size: 14px;
+  font-weight: bold;
+}
+.lyrics-container {
+  margin-top: 30px;
+}
+
+.song-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.song-details p {
+  background-color: #242430;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #dddddd;
+}
+
+.song-details strong {
+  color: white;
+}
+
+.song-description {
+  margin-top: 15px;
+  color: #d0d0d0;
+}
+
+.preview-box {
+  background-color: #242430;
+  padding: 15px;
+  border-left: 4px solid #ff4d6d;
+  border-radius: 8px;
+  margin-top: 18px;
+}
+
+.preview-box h3 {
+  color: #ff4d6d;
+  margin-bottom: 8px;
+}
+
+.preview-box p {
+  color: #dddddd;
+  font-size: 16px;
+}
+
+.listen-btn {
+  display: inline-block;
+  margin-top: 18px;
+  background-color: #ff4d6d;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.listen-btn:hover {
+  background-color: #ff2f55;
+}
+
+@media (max-width: 768px) {
+  .song-details {
+    grid-template-columns: 1fr;
+  }
+}
+.home-section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.home-section h1 {
+  font-size: 56px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.home-subtitle {
+  color: #ff4d6d !important;
+  font-size: 22px !important;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.home-description {
+  max-width: 750px;
+  margin: 0 auto 35px;
+}
+
+.project-info,
+.features-box {
+  background-color: #1b1b22;
+  padding: 25px;
+  border-radius: 16px;
+  margin-top: 25px;
+  text-align: left;
+}
+
+.project-info h2,
+.features-box h2 {
+  color: #ff4d6d;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.info-grid div {
+  background-color: #242430;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.info-grid strong {
+  color: white;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.info-grid p {
+  color: #cfcfcf;
+  font-size: 16px;
+}
+
+.features-box ul {
+  padding-left: 25px;
+  line-height: 1.9;
+  color: #dcdcdc;
+}
+
+@media (max-width: 768px) {
+  .home-section h1 {
+    font-size: 40px;
+  }
+
+  .home-subtitle {
+    font-size: 18px !important;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-info,
+  .features-box {
+    text-align: left;
+  }
+}
